@@ -32,6 +32,7 @@ export default function Footer() {
           <span>© {year} اشکان فکری. همه‌ی حقوق محفوظ است.</span>
           <span className="footer-made">
             ساخته‌شده با <span className="footer-heart">♥</span> و React
+         <span>در رشت</span>
           </span>
           <a className="footer-top-link" href="#home">
             بازگشت به بالا
