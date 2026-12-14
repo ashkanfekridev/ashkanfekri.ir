@@ -1,7 +1,16 @@
 import { defineConfig } from 'vite'
-import tailwindcss from '@tailwindcss/vite'
+
 export default defineConfig({
-  plugins: [
-    tailwindcss(),
-  ],
+  base: '/',
+  esbuild: {
+    jsx: 'automatic',
+  },
+  build: {
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        blog: 'blog/index.html',
+      },
+    },
+  },
 })
